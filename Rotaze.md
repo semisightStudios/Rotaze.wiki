@@ -9,4 +9,4 @@ Rotaze is a 2D maze-based platformer game where one must move a ball from point 
 Rotaze has been developed using Unity, and it is the first project of Semisight Studios, a solo-dev game "studio" consisting of a person who goes by the username of "Ripegame". Rotaze was originally meant to be a small project made in Scratch, however due to the simplicity of the game engine the idea was abandoned until a few years later when Ripegame started to use Unity.
 
 # See more
-- Spikes
+- To be added
