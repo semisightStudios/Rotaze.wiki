@@ -7,4 +7,4 @@ Welcome to the Rotaze GitHub Wiki!
 
 Rotaze is a 2D maze-based platformer game where one must move a ball from point A to point B. However, instead of moving the ball you play as, you control the maze by rotating it. The ball is affected by gravity, meaning that the only way to move the ball to the goal is by rotating the maze to certain angles in which the ball will then roll in that direction.
 
-Rotaze has been developed using Unity, and it is the first project of Semisight Studios, a solo-dev game "studio" consisting of a person who goes by the username of "Ripegame". Rotaze was originally meant to be a small project made in Scratch, however due to the simplicity of the game engine the idea was abandoned until a few years later when Ripegame started to use Unity.
+Rotaze has been developed using Unity, and it is the first project of Semisight Studios, an Australian solo-dev game "studio" consisting of a person who goes by the username of "Ripegame". Rotaze was originally meant to be a small project made in Scratch, however due to the simplicity of the game engine the idea was abandoned until a few years later when Ripegame started to use Unity.
