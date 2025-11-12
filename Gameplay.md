@@ -22,9 +22,9 @@ This system and design is heavily based off of how spikes work in the popular pl
 
 _The sprite used for Keys in-game. It is given colour when a level begins, so as to save space on the player's hard drive_
 ***
-Doors are the least dangerous obstacles in Rotaze (obviously), and Keys are the only items to exist within Rotaze, and by extension the only things the player can pick up. Keys currently have a **Polygon Collider 2D** hitbox that almost perfectly matches their shape, however there are plans to replace this with a regular **Box Collider 2D** hitbox, thus lowering impact on performance and giving players a slightly better advantage by being able to pick up Keys without technically touching them.
+Doors are the least dangerous obstacles in Rotaze (obviously), and Keys are the only items to exist within Rotaze, and by extension the only things the player can pick up.
 
-When the Ball collides with a Door, the player will not be able to pass through unless they have a Key of the same colour. Upon touching a Key, the Key will shrink and move to the player's "inventory". Keys in this state allow the player to unlock corresponding Doors, and appear beside the Ball. As the Ball rolls, the Keys currently equipped will rotate along with it. Once a Door has been unlocked, it is impossible to close it again unless the player dies. The GIF below displays most of what has been said in this paragraph.
+When the Ball collides with a Door, the player will not be able to pass through unless they have a Key of the same colour. Upon touching a Key, the Key will move to the player's "inventory". Keys in this state allow the player to unlock corresponding Doors, and appear beside the Ball. As the Ball rolls, the Keys currently equipped will rotate along with it. Once a Door has been unlocked, it is impossible to close it again unless the player dies. The GIF below displays most of what has been said in this paragraph.
 ***
 ![rotazePlayerKeyExample](https://github.com/user-attachments/assets/2de0a45e-f7c1-44a9-a3ca-485c9d8f2b60)
 
@@ -37,10 +37,8 @@ The player is able to hold multiple Keys at once. This is usually irrelevant, as
 
 _The reference gameObjects used by keyBehaviour.cs to give Keys their colours — in this case, a good, easy list of all the available Keys in Rotaze_
 ***
-In order to save space on the player's hard drive (and also so less work has to be done), Keys use a single white and grey sprite (that of which was made in Microsoft Paint and modeled after [this Wikimedia image](https://commons.wikimedia.org/wiki/File:Standard-lock-key.jpg)) that then gets changed to one of the following colours based on the order the player is supposed to collect the Keys in:
+In order to save space on the player's hard drive (and also so less work has to be done), Keys use a single white and grey sprite (that of which was made in Microsoft Paint and modeled after [this Wikimedia image](https://commons.wikimedia.org/wiki/File:Standard-lock-key.jpg)) that then gets changed to one of the following colours based on the order the player is supposed to unlock the Doors in:
 1. Gold (rgba(255, 215, 0, 255), #FFD700)
 2. Silver (rgba(192, 192, 192, 255), #C0C0C0)
 3. Sapphire (rgba(13, 83, 186, 255), #0D53BA)
 4. Rose Quartz (rgba(217, 134, 185, 255), #D986B9)
-
-The Keys spread out through the level already have these colours applied to them, as the colours have been manually selected in the Unity Editor. However, Keys that appear in the player's inventory use the keyBehaviour.cs script to get their colouration. Doors also get their colours selected manually, and share the same colour palette as Keys, however their corresponding doorBehaviour.cs script does not affect this, as no more Doors are created after the first frame update.
