@@ -43,7 +43,7 @@ In order to save space on the player's hard drive (and also so less work has to 
 3. Sapphire (rgba(13, 83, 186, 255), #0D53BA)
 4. Rose Quartz (rgba(217, 134, 185, 255), #D986B9)
 
-# Reverse Gravity
+# 3. Reverse Gravity
 ![rotazePlayerRvsGravityExample](https://github.com/user-attachments/assets/55679639-0c58-46da-aeab-508cf226f0e2)
 
 _The player using Reverse Gravity to avoid Spikes and Red Walls_
