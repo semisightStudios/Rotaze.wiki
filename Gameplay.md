@@ -42,3 +42,12 @@ In order to save space on the player's hard drive (and also so less work has to 
 2. Silver (rgba(192, 192, 192, 255), #C0C0C0)
 3. Sapphire (rgba(13, 83, 186, 255), #0D53BA)
 4. Rose Quartz (rgba(217, 134, 185, 255), #D986B9)
+
+# Reverse Gravity
+![rotazePlayerRvsGravityExample](https://github.com/user-attachments/assets/55679639-0c58-46da-aeab-508cf226f0e2)
+
+_The player using Reverse Gravity to avoid Spikes and Red Walls_
+***
+Reverse Gravity is a feature implemented to make Rotaze easier and so all levels would be possible. Gravity is reversed by pressing **W**, **I**, or **Up Arrow**, and is reverted by pressing **S**, **K**, or **Down Arrow**.
+
+If gravity is reversed when the player dies, the particles emitted from the player's death effect are made to fall upwards whereas if gravity was reverted the particles would fall down. Once the player dies, gravity cannot be reversed or reverted and is stuck in whatever state it was already in until the player respawns.
