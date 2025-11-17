@@ -27,8 +27,12 @@ _**NOTE: These are guesses based on observed data via Task Manager. They may be 
 
 _**Effective as of 0.0.5a**_
 ***
-**CPU**: _unknown, to be added (least powerful CPU known to have run Rotaze: Intel Core i7-9750H @ 2.60GHz)_
+**CPU**: Intel Core i5 or better
 
-**Memory**: 256 Megabytes
+**Memory**: 256 Megabytes or more
 
-**Platform**: Windows 10/11
+**Platform**: Windows (64-Bit) 10/11
+
+**Storage**: 128 Megabytes or more
+
+**Monitor**: 1920 x 1080 pixels
