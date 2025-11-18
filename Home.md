@@ -1,4 +1,4 @@
-<img width="391" height="148" alt="Rotaze logo" src="https://github.com/user-attachments/assets/f24fa8a6-da97-4a04-9c1e-9cd690f11d78" />
+<img width="75%" height="75%" alt="Rotaze logo" src="https://github.com/user-attachments/assets/f24fa8a6-da97-4a04-9c1e-9cd690f11d78" />
 
 _Logo used since version 0.0.4a_
 
@@ -15,8 +15,6 @@ Welcome to the Rotaze GitHub Wiki!
 **Game Engine**: Unity 2022.3.20f1
 
 **Latest Version**: 0.0.5a
-
-**Latest Version's Unzipped Size**: 54.1 Megabytes
 
 **Genres**: Platformer, puzzle, indie
 
@@ -35,4 +33,4 @@ _**Effective as of 0.0.5a**_
 
 **Storage**: 128 Megabytes or more
 
-**Monitor**: 1920 x 1080 pixels
+**Monitor**: Any landscape 16:9 monitor above or equal to 1280 x 720 pixels
