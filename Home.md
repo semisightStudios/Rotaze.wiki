@@ -27,7 +27,7 @@ _**Effective as of 0.0.5a**_
 ***
 **CPU**: Intel Core i5 or better
 
-**Memory**: 256 Megabytes or more
+**Memory**: 512 Megabytes or more
 
 **Platform**: Windows (64-Bit) 10/11
 
