@@ -4,7 +4,12 @@ _Assets ripped from: **0.0.6a - Test Build 7**_
 
 _Sprites listed are shown not to scale_
 
-# Sprites
+>**Contents**
+>* [Sprites](https://github.com/semisightStudios/Rotaze/wiki/Assets#1-sprites)
+>* [Audio](https://github.com/semisightStudios/Rotaze/wiki/Assets#2-audio)
+>   * [SFX](https://github.com/semisightStudios/Rotaze/wiki/Assets#21-sfx)
+
+# 1. Sprites
 <img width="10%" height="10%" alt="arrow button" src="https://github.com/user-attachments/assets/d8d6546c-91b7-471a-aa02-bec7d530bde3" />
 
 [arrow button.png - Click to download](https://github.com/user-attachments/assets/d8d6546c-91b7-471a-aa02-bec7d530bde3)
@@ -132,9 +137,9 @@ _Sprites listed are shown not to scale_
 <img width="50%" height="50%" alt="World 2, Level 5" src="https://github.com/user-attachments/assets/40bfdaa9-7770-4857-8684-3650c820b059" />
 
 [World 2, Level 5.png - Click to download](https://github.com/user-attachments/assets/40bfdaa9-7770-4857-8684-3650c820b059)
-# Audio
+# 2. Audio
 _NOTE: Due to GitHub Wiki limitations, audio files cannot be previewed before download_
-## SFX
+## 2.1 SFX
 [backButtonPressed.wav - Click to download](https://github.com/user-attachments/files/23693739/backButtonPressed.wav)
 
 [buttonPressed.wav - Click to download](https://github.com/user-attachments/files/23693742/buttonPressed.wav)
