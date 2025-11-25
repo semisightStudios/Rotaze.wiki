@@ -6,6 +6,12 @@ Rotaze is a 2D maze-based puzzle and strategy game that requires players to rota
 
 In addition to these basic gameplay mechanics, players also have to navigate through certain obstacles placed randomly throughout each maze, including spikes and doors.
 
+>**Contents**
+>* [Spikes & Red Walls](https://github.com/semisightStudios/Rotaze/wiki/Gameplay#1-spikes--red-walls)
+>* [Keys & Doors](https://github.com/semisightStudios/Rotaze/wiki/Gameplay#2-keys--doors)
+>   * [Key Colours](https://github.com/semisightStudios/Rotaze/wiki/Gameplay#21-key-colours)
+>* [Reverse Gravity](https://github.com/semisightStudios/Rotaze/wiki/Gameplay#3-reverse-gravity)
+
 # 1. Spikes & Red Walls
 ![rotazePlayerDeathExample](https://github.com/user-attachments/assets/8f782870-9e05-4eb4-b91c-2512deb98288)
 
