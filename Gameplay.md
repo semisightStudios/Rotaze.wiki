@@ -11,6 +11,7 @@ In addition to these basic gameplay mechanics, players also have to navigate thr
 >* [Keys & Doors](https://github.com/semisightStudios/Rotaze/wiki/Gameplay#2-keys--doors)
 >   * [Key Colours](https://github.com/semisightStudios/Rotaze/wiki/Gameplay#21-key-colours)
 >* [Reverse Gravity](https://github.com/semisightStudios/Rotaze/wiki/Gameplay#3-reverse-gravity)
+>* [Inherited Pages](https://github.com/semisightStudios/Rotaze/wiki/Gameplay#inherited-pages)
 
 # 1. Spikes & Red Walls
 ![rotazePlayerDeathExample](https://github.com/user-attachments/assets/8f782870-9e05-4eb4-b91c-2512deb98288)
@@ -57,3 +58,6 @@ _The player using Reverse Gravity to avoid Spikes and Red Walls_
 Reverse Gravity is a feature implemented to make Rotaze easier and so all levels would be possible. Gravity is reversed by pressing **W**, **I**, or **Up Arrow**, and is reverted by pressing **S**, **K**, or **Down Arrow**.
 
 If gravity is reversed when the player dies, the particles emitted from the player's death effect are made to fall upwards whereas if gravity was reverted the particles would fall down. Once the player dies, gravity cannot be reversed or reverted and is stuck in whatever state it was already in until the player respawns.
+
+# Inherited Pages
+* [Gameplay:World 1](https://github.com/semisightStudios/Rotaze/wiki/Gameplay:World-1)
