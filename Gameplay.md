@@ -60,4 +60,5 @@ Reverse Gravity is a feature implemented to make Rotaze easier and so all levels
 If gravity is reversed when the player dies, the particles emitted from the player's death effect are made to fall upwards whereas if gravity was reverted the particles would fall down. Once the player dies, gravity cannot be reversed or reverted and is stuck in whatever state it was already in until the player respawns.
 
 # Inherited Pages
-* [Gameplay:World 1](https://github.com/semisightStudios/Rotaze/wiki/Gameplay:World-1)
+* [World 1](https://github.com/semisightStudios/Rotaze/wiki/Gameplay:World-1)
+  * [Level 1](https://github.com/semisightStudios/Rotaze/wiki/Gameplay:World-1:Level-1)
