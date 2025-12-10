@@ -3,4 +3,5 @@ Wiki Browser
 * [Gameplay](https://github.com/semisightStudios/Rotaze/wiki/Gameplay)
   * [World 1](https://github.com/semisightStudios/Rotaze/wiki/Gameplay:World-1)
     * [Level 1](https://github.com/semisightStudios/Rotaze/wiki/Gameplay:World-1:Level-1)
+    * [Level 2](https://github.com/semisightStudios/Rotaze/wiki/Gameplay:World-1:Level-2)
 * [Assets](https://github.com/semisightStudios/Rotaze/wiki/Assets)
