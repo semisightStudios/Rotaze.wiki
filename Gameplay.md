@@ -62,3 +62,4 @@ If gravity is reversed when the player dies, the particles emitted from the play
 # Inherited Pages
 * [World 1](https://github.com/semisightStudios/Rotaze/wiki/Gameplay:World-1)
   * [Level 1](https://github.com/semisightStudios/Rotaze/wiki/Gameplay:World-1:Level-1)
+  * [Level 2](https://github.com/semisightStudios/Rotaze/wiki/Gameplay:World-1:Level-2)
