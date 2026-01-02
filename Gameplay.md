@@ -18,16 +18,14 @@ In addition to these basic gameplay mechanics, players also have to navigate thr
 
 _An example of how Spikes and Red Walls work as of version 0.0.6a_
 ***
-Spikes and Red Walls are the most dangerous obstacles in Rotaze. Upon being touched, the player "dies" and is forced to restart the level again. Previously, when the player died the Ball just disappeared, and until version 0.0.3a no sound would play at all — only after 0.0.3a did it play the death.wav sound effect. However, as of version 0.0.6a, the player now has a "death effect" which utilises Unity's Particle System to make the player explode into 3-10 squares of varying rotation and size.
-
-A small detail was implemented with this death effect where if the player had gravity reversed these particles would fall upwards, whereas if the player had not had gravity reversed the particles would fall down. When these particles collide with Spikes and walls they bounce away in the other direction, and over the course of 1.5 seconds the particles shrink until they become non-existent.
+Spikes and Red Walls are the most dangerous obstacles in Rotaze. Upon being touched, the player "dies" and is forced to restart the level again. Previously, when the player died the Ball just disappeared, and until version 0.0.3a no sound would play at all — only after 0.0.3a did it play the death.wav sound effect. However, as of version 0.0.6a, the player now has a "death effect" which makes the Ball explode into 3-10 squares of varying rotation and size.
 
 This system and design is heavily based off of how spikes work in the popular platformer game **Geometry Dash** by **RobTop Games**, which **Ripegame** happens to be a fan of as well, likely being what sparked the idea.
 
 # 2. Keys & Doors
 <img width="172" height="75" alt="key" src="https://github.com/user-attachments/assets/e1151635-7fb2-4bfe-9818-d533acb744db" />
 
-_The sprite used for Keys in-game. It is given colour when a level begins, so as to save space on the player's hard drive_
+_The sprite used for Keys in-game_
 ***
 Doors are the least dangerous obstacles in Rotaze (obviously), and Keys are the only items to exist within Rotaze, and by extension the only things the player can pick up.
 
@@ -57,7 +55,7 @@ _The player using Reverse Gravity to avoid Spikes and Red Walls_
 ***
 Reverse Gravity is a feature implemented to make Rotaze easier and so all levels would be possible. Gravity is reversed by pressing **W**, **I**, or **Up Arrow**, and is reverted by pressing **S**, **K**, or **Down Arrow**.
 
-If gravity is reversed when the player dies, the particles emitted from the player's death effect are made to fall upwards whereas if gravity was reverted the particles would fall down. Once the player dies, gravity cannot be reversed or reverted and is stuck in whatever state it was already in until the player respawns.
+If gravity is reversed when the player dies, the particles emitted from the player's death effect are made to fall upwards, whereas if gravity was reverted the particles would fall down.
 
 # Inherited Pages
 * [World 1](https://github.com/semisightStudios/Rotaze/wiki/Gameplay:World-1)
