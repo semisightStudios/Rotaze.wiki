@@ -2,7 +2,7 @@
 
 _Icon of World 1, Level 1_
 ***
-Rotaze is a 2D maze-based puzzle and strategy game that requires players to rotate a maze and reverse gravity to roll a ball from the spawnpoint to the goal, marked by a green rectangle usually at the bottom of the maze. This is done either by using **WASD**, **IJKL** or **arrow keys**. Support for mobile devices and consoles is planned in the future, in which players will either tap on edges of the screen to rotate the maze and reverse gravity (on mobile) or use a **D-Pad** or one of the **joysticks** (on console).
+Rotaze is a 2D maze-based puzzle game that requires players to rotate a maze and reverse gravity to roll a ball from the spawnpoint to the goal, marked by a green rectangle usually at the bottom of the maze. This is done either by using **WASD**, **IJKL** or **arrow keys**. Support for mobile devices and consoles is planned in the future, in which players will either tap on edges of the screen to rotate the maze and reverse gravity (on mobile) or use a **D-Pad** or one of the **joysticks** (on console).
 
 In addition to these basic gameplay mechanics, players also have to navigate through certain obstacles placed randomly throughout each maze, including spikes and doors.
 
@@ -61,3 +61,4 @@ If gravity is reversed when the player dies, the particles emitted from the play
 * [World 1](https://github.com/semisightStudios/Rotaze/wiki/Gameplay:World-1)
   * [Level 1](https://github.com/semisightStudios/Rotaze/wiki/Gameplay:World-1:Level-1)
   * [Level 2](https://github.com/semisightStudios/Rotaze/wiki/Gameplay:World-1:Level-2)
+  * [Level 3](https://github.com/semisightStudios/Rotaze/wiki/Gameplay:World-1:Level-3)
