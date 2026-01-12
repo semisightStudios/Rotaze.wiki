@@ -11,7 +11,7 @@ _The icon for World 1, Level 1_
 >_"To rotate the maze right, press [D], [L] or [→]"_
 ***
 **World 1, Level 1** was a level that was originally designed on paper. Below is the drawing that **Ripegame** made of it prior to beginning development on **Rotaze**.
-***
+
 <img width="35%" height="35%" alt="world 1 level 1 original design drawing" src="https://github.com/user-attachments/assets/7ca6a997-c416-4c37-96a6-aa9b0299db88" />
 
 _The drawing of **World 1, Level 1** made by **Ripegame**. Note **Rotaze's** placeholder name "Maze Game" in the title_
