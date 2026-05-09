@@ -14,7 +14,7 @@ Welcome to the Rotaze GitHub Wiki!
 
 **Game Engine**: Unity 2022.3.20f1
 
-**Latest Version**: 0.0.5a
+**Latest Version**: 0.0.6a
 
 **Genres**: Platformer, puzzle, indie
 
