@@ -29,7 +29,7 @@ _**NOTE: Some of the system requirements listed here are guesses based on observ
 
 _**Effective as of 0.0.6a**_
 ***
-**CPU**: Any standard dual-core Intel/AMD processor released after 2004\`*
+**CPU**: Any standard dual-core Intel/AMD processor released after 2005\`*
 
 **Memory**: 4 Gigabytes or more\`
 
