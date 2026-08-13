@@ -25,7 +25,7 @@ controls map.png
 ***
 <img width="25%" height="25%" alt="door top-bottom" src="https://github.com/user-attachments/assets/4cf71c9d-4af4-43bb-9b77-d5982ef0045e" />
 
-door top-bottom.png
+door base.png
 ***
 <img width="25%" height="25%" alt="key" src="https://github.com/user-attachments/assets/d9cf08e3-ba07-4bb7-b0be-d60c22562d24" />
 
